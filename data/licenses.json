@@ -1,13 +1,13 @@
 {
   "source": "CSV Imports/mmcp_business_licenses_latest.csv",
-  "generatedAt": "2026-12-02T08:20:15.330Z",
-  "total": 358,
+  "generatedAt": "2026-12-03T12:58:59.460Z",
+  "total": 357,
   "typeTotals": {
     "Cultivator Facility": 107,
     "Processing Facility": 39,
     "Transportation Entity": 14,
     "Testing Facility": 2,
-    "Dispensary": 191,
+    "Dispensary": 190,
     "Disposal Entity": 4,
     "Research Facility": 1
   },
@@ -1508,8 +1508,8 @@
       "type": "Cultivator Facility",
       "typeSlug": "cultivator-facility",
       "county": "Coahoma",
-      "expiration": "12-05-2026",
-      "issueDate": "12-05-2025",
+      "expiration": "12-05-2027",
+      "issueDate": "12-02-2026",
       "ownerName": "Laura Lewis, Michael Lewis, Michael Lewis",
       "physicalAddress": "",
       "mailingAddress": "",
@@ -2304,28 +2304,6 @@
       "email": "begreenms@gmail.com",
       "recordId": "5612",
       "isDispensary": false
-    },
-    {
-      "id": "DSPY014937",
-      "businessName": "Aeroma Dispensary Company LLC",
-      "type": "Dispensary",
-      "typeSlug": "dispensary",
-      "county": "Lamar",
-      "expiration": "12-01-2026",
-      "issueDate": "11-25-2025",
-      "ownerName": "James Williamson, Charles Blankenship, William Klaus",
-      "physicalAddress": "6610 US-98 Hattiesburg, MS 39402",
-      "mailingAddress": "6610 US-98 Hattiesburg, MS 39402",
-      "phone": "(601) 906-7385",
-      "email": "info@aeromacannabis.com",
-      "recordId": "5682",
-      "isDispensary": true,
-      "geocodeStatus": "matched",
-      "lat": 31.316909432123,
-      "lng": -89.423986663893,
-      "geocodeLabel": "6610 US HWY 98, HATTIESBURG, MS, 39402",
-      "houseDistrict": "101",
-      "senateDistrict": "44"
     },
     {
       "id": "DSPY015123",
@@ -3786,8 +3764,8 @@
       "type": "Cultivator Facility",
       "typeSlug": "cultivator-facility",
       "county": "Forrest",
-      "expiration": "12-02-2026",
-      "issueDate": "12-01-2025",
+      "expiration": "12-02-2027",
+      "issueDate": "12-02-2026",
       "ownerName": "George Junkert",
       "physicalAddress": "",
       "mailingAddress": "",
@@ -4890,7 +4868,7 @@
       "type": "Research Facility",
       "typeSlug": "research-facility",
       "county": "Lafayette",
-      "expiration": "01-09-2027",
+      "expiration": "01-09-2028",
       "issueDate": "01-09-2025",
       "ownerName": "University of Mississippi",
       "physicalAddress": "",
@@ -6215,7 +6193,7 @@
       "county": "Simpson",
       "expiration": "06-22-2027",
       "issueDate": "06-22-2026",
-      "ownerName": "Michael Jones, Jason Jones, Chris Jones, Justin Jones",
+      "ownerName": "Justin Jones, Michael Jones, Jason Jones, Chris Jones",
       "physicalAddress": "",
       "mailingAddress": "",
       "phone": "(601) 613-7363",
@@ -9162,9 +9140,9 @@
     },
     "Lamar": {
       "county": "Lamar",
-      "total": 9,
+      "total": 8,
       "byType": {
-        "Dispensary": 5,
+        "Dispensary": 4,
         "Cultivator Facility": 2,
         "Processing Facility": 2
       },
@@ -9199,22 +9177,6 @@
           "phone": "(601) 297-0140",
           "email": "blueskyent@bellsouth.net",
           "recordId": "1471",
-          "isDispensary": true
-        },
-        {
-          "id": "DSPY014937",
-          "businessName": "Aeroma Dispensary Company LLC",
-          "type": "Dispensary",
-          "typeSlug": "dispensary",
-          "county": "Lamar",
-          "expiration": "12-01-2026",
-          "issueDate": "11-25-2025",
-          "ownerName": "James Williamson, Charles Blankenship, William Klaus",
-          "physicalAddress": "6610 US-98 Hattiesburg, MS 39402",
-          "mailingAddress": "6610 US-98 Hattiesburg, MS 39402",
-          "phone": "(601) 906-7385",
-          "email": "info@aeromacannabis.com",
-          "recordId": "5682",
           "isDispensary": true
         },
         {
@@ -10658,7 +10620,6 @@
       "101": [
         "DSPY005037",
         "DSPY007137",
-        "DSPY014937",
         "DSPY016137"
       ],
       "102": [
@@ -10944,8 +10905,7 @@
       ],
       "44": [
         "DSPY003418",
-        "DSPY007137",
-        "DSPY014937"
+        "DSPY007137"
       ],
       "45": [
         "DSPY001837",
@@ -11019,9 +10979,9 @@
   },
   "dispensaryGeocoding": {
     "provider": "U.S. Census Geocoder",
-    "generatedAt": "2026-12-02T08:20:15.640Z",
-    "total": 191,
-    "matched": 166,
+    "generatedAt": "2026-12-03T12:58:59.845Z",
+    "total": 190,
+    "matched": 165,
     "unmatched": 25
   }
 }
