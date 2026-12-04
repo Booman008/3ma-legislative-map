@@ -1,6 +1,6 @@
 {
   "source": "CSV Imports/mmcp_business_licenses_latest.csv",
-  "generatedAt": "2026-12-03T12:58:59.460Z",
+  "generatedAt": "2026-12-04T19:30:00.057Z",
   "total": 357,
   "typeTotals": {
     "Cultivator Facility": 107,
@@ -1704,8 +1704,8 @@
       "type": "Processing Facility",
       "typeSlug": "processing-facility",
       "county": "Rankin",
-      "expiration": "12-05-2026",
-      "issueDate": "12-05-2025",
+      "expiration": "12-05-2027",
+      "issueDate": "12-03-2026",
       "ownerName": "Stash House MS, LLC",
       "physicalAddress": "",
       "mailingAddress": "",
@@ -10979,7 +10979,7 @@
   },
   "dispensaryGeocoding": {
     "provider": "U.S. Census Geocoder",
-    "generatedAt": "2026-12-03T12:58:59.845Z",
+    "generatedAt": "2026-12-04T19:30:00.456Z",
     "total": 190,
     "matched": 165,
     "unmatched": 25
