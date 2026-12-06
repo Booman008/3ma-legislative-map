@@ -1,6 +1,6 @@
 {
   "source": "CSV Imports/mmcp_business_licenses_latest.csv",
-  "generatedAt": "2026-12-05T18:59:43.063Z",
+  "generatedAt": "2026-12-06T18:57:21.907Z",
   "total": 357,
   "typeTotals": {
     "Cultivator Facility": 107,
@@ -10979,7 +10979,7 @@
   },
   "dispensaryGeocoding": {
     "provider": "U.S. Census Geocoder",
-    "generatedAt": "2026-12-05T18:59:43.426Z",
+    "generatedAt": "2026-12-06T18:57:22.118Z",
     "total": 190,
     "matched": 165,
     "unmatched": 25
