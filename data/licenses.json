@@ -1,9 +1,9 @@
 {
   "source": "CSV Imports/mmcp_business_licenses_latest.csv",
-  "generatedAt": "2026-12-08T00:08:05.343Z",
-  "total": 357,
+  "generatedAt": "2026-12-08T22:08:15.683Z",
+  "total": 358,
   "typeTotals": {
-    "Cultivator Facility": 107,
+    "Cultivator Facility": 108,
     "Processing Facility": 39,
     "Transportation Entity": 14,
     "Testing Facility": 2,
@@ -1592,6 +1592,22 @@
       "phone": "(228) 297-0421",
       "email": "moosemeadows5@gmail.com",
       "recordId": "2297",
+      "isDispensary": false
+    },
+    {
+      "id": "CULV002772",
+      "businessName": "Home grown cannabis Co.",
+      "type": "Cultivator Facility",
+      "typeSlug": "cultivator-facility",
+      "county": "Tunica",
+      "expiration": "12-09-2026",
+      "issueDate": "10-28-2025",
+      "ownerName": "Ron Jones, Clayton Allen, Stanley Rojeski",
+      "physicalAddress": "",
+      "mailingAddress": "",
+      "phone": "(210) 797-1006",
+      "email": "mshomegrowncannabis@gmail.com",
+      "recordId": "2314",
       "isDispensary": false
     },
     {
@@ -4609,7 +4625,7 @@
       "county": "Harrison",
       "expiration": "09-05-2027",
       "issueDate": "08-27-2026",
-      "ownerName": "Joseph Pepe, Blessed Goat LLC",
+      "ownerName": "Gina Pepe, Kristen Pepe, Blessed Goat LLC",
       "physicalAddress": "8288 FIRETOWER RD PASS CHRIS, MS 39571",
       "mailingAddress": "8288 FIRETOWER RD H PASS CHRIS, MS 39571",
       "phone": "(985) 788-5639",
@@ -8885,7 +8901,7 @@
           "county": "Harrison",
           "expiration": "09-05-2027",
           "issueDate": "08-27-2026",
-          "ownerName": "Joseph Pepe, Blessed Goat LLC",
+          "ownerName": "Gina Pepe, Kristen Pepe, Blessed Goat LLC",
           "physicalAddress": "8288 FIRETOWER RD PASS CHRIS, MS 39571",
           "mailingAddress": "8288 FIRETOWER RD H PASS CHRIS, MS 39571",
           "phone": "(985) 788-5639",
@@ -9809,6 +9825,15 @@
       },
       "dispensaries": []
     },
+    "Tunica": {
+      "county": "Tunica",
+      "total": 4,
+      "byType": {
+        "Cultivator Facility": 3,
+        "Processing Facility": 1
+      },
+      "dispensaries": []
+    },
     "George": {
       "county": "George",
       "total": 2,
@@ -9991,15 +10016,6 @@
         "Testing Facility": 1,
         "Cultivator Facility": 1,
         "Transportation Entity": 1,
-        "Processing Facility": 1
-      },
-      "dispensaries": []
-    },
-    "Tunica": {
-      "county": "Tunica",
-      "total": 3,
-      "byType": {
-        "Cultivator Facility": 2,
         "Processing Facility": 1
       },
       "dispensaries": []
@@ -10979,7 +10995,7 @@
   },
   "dispensaryGeocoding": {
     "provider": "U.S. Census Geocoder",
-    "generatedAt": "2026-12-08T00:08:05.724Z",
+    "generatedAt": "2026-12-08T22:08:16.035Z",
     "total": 190,
     "matched": 165,
     "unmatched": 25
