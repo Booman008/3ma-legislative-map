@@ -1,6 +1,6 @@
 {
   "source": "CSV Imports/mmcp_county_metrics_latest.csv",
-  "generatedAt": "2026-12-10T01:10:20.228Z",
+  "generatedAt": "2026-12-11T03:58:43.949Z",
   "counties": 82,
   "countyMetrics": {
     "Adams": {
@@ -9,11 +9,11 @@
       "workers": 49,
       "practitioners": 5,
       "practitionerDensity": 0,
-      "activeCardholders": 1179,
-      "patientDensity": 41.50239369191777,
+      "activeCardholders": 1180,
+      "patientDensity": 41.537595043649674,
       "dispensaryBusinesses": 3,
       "relatedBusinesses": 79,
-      "totalProgramRecords": 2389
+      "totalProgramRecords": 2391
     },
     "Alcorn": {
       "county": "Alcorn",
@@ -21,11 +21,11 @@
       "workers": 67,
       "practitioners": 7,
       "practitionerDensity": 0,
-      "activeCardholders": 1317,
-      "patientDensity": 38.50426850660742,
+      "activeCardholders": 1315,
+      "patientDensity": 38.44579581335516,
       "dispensaryBusinesses": 4,
       "relatedBusinesses": 99,
-      "totalProgramRecords": 4264
+      "totalProgramRecords": 4262
     },
     "Amite": {
       "county": "Amite",
@@ -45,11 +45,11 @@
       "workers": 16,
       "practitioners": 0,
       "practitionerDensity": 0,
-      "activeCardholders": 277,
-      "patientDensity": 15.820435204751842,
+      "activeCardholders": 278,
+      "patientDensity": 15.87754868924553,
       "dispensaryBusinesses": 1,
       "relatedBusinesses": 22,
-      "totalProgramRecords": 811
+      "totalProgramRecords": 812
     },
     "Benton": {
       "county": "Benton",
@@ -117,11 +117,11 @@
       "workers": 1,
       "practitioners": 1,
       "practitionerDensity": 0,
-      "activeCardholders": 165,
-      "patientDensity": 20.530048525569242,
+      "activeCardholders": 164,
+      "patientDensity": 20.405623989050643,
       "dispensaryBusinesses": 0,
       "relatedBusinesses": 1,
-      "totalProgramRecords": 496
+      "totalProgramRecords": 495
     },
     "Claiborne": {
       "county": "Claiborne",
@@ -153,23 +153,23 @@
       "workers": 32,
       "practitioners": 2,
       "practitionerDensity": 0,
-      "activeCardholders": 394,
-      "patientDensity": 21.436343852013056,
+      "activeCardholders": 395,
+      "patientDensity": 21.490750816104462,
       "dispensaryBusinesses": 1,
       "relatedBusinesses": 45,
-      "totalProgramRecords": 1382
+      "totalProgramRecords": 1383
     },
     "Coahoma": {
       "county": "Coahoma",
       "caregivers": 0,
-      "workers": 25,
+      "workers": 26,
       "practitioners": 4,
       "practitionerDensity": 0,
       "activeCardholders": 182,
       "patientDensity": 9.011239292964301,
       "dispensaryBusinesses": 0,
-      "relatedBusinesses": 45,
-      "totalProgramRecords": 468
+      "relatedBusinesses": 46,
+      "totalProgramRecords": 469
     },
     "Copiah": {
       "county": "Copiah",
@@ -189,8 +189,8 @@
       "workers": 23,
       "practitioners": 0,
       "practitionerDensity": 0,
-      "activeCardholders": 306,
-      "patientDensity": 16.90794562935131,
+      "activeCardholders": 305,
+      "patientDensity": 16.852690905072382,
       "dispensaryBusinesses": 0,
       "relatedBusinesses": 27,
       "totalProgramRecords": 935
@@ -201,11 +201,11 @@
       "workers": 196,
       "practitioners": 18,
       "practitionerDensity": 0,
-      "activeCardholders": 4423,
-      "patientDensity": 23.069741241269956,
+      "activeCardholders": 4420,
+      "patientDensity": 23.05409366638327,
       "dispensaryBusinesses": 13,
       "relatedBusinesses": 291,
-      "totalProgramRecords": 13868
+      "totalProgramRecords": 13875
     },
     "Forrest": {
       "county": "Forrest",
@@ -213,11 +213,11 @@
       "workers": 149,
       "practitioners": 10,
       "practitionerDensity": 0,
-      "activeCardholders": 1854,
-      "patientDensity": 23.735757265394955,
+      "activeCardholders": 1852,
+      "patientDensity": 23.710152349251057,
       "dispensaryBusinesses": 6,
       "relatedBusinesses": 232,
-      "totalProgramRecords": 5992
+      "totalProgramRecords": 5991
     },
     "Franklin": {
       "county": "Franklin",
@@ -237,11 +237,11 @@
       "workers": 59,
       "practitioners": 1,
       "practitionerDensity": 0,
-      "activeCardholders": 748,
-      "patientDensity": 29.67547409346981,
+      "activeCardholders": 747,
+      "patientDensity": 29.635800999761962,
       "dispensaryBusinesses": 2,
       "relatedBusinesses": 70,
-      "totalProgramRecords": 1942
+      "totalProgramRecords": 1941
     },
     "Greene": {
       "county": "Greene",
@@ -249,11 +249,11 @@
       "workers": 29,
       "practitioners": 0,
       "practitionerDensity": 0,
-      "activeCardholders": 157,
-      "patientDensity": 11.58500590318772,
+      "activeCardholders": 156,
+      "patientDensity": 11.511216056670602,
       "dispensaryBusinesses": 0,
       "relatedBusinesses": 84,
-      "totalProgramRecords": 529
+      "totalProgramRecords": 528
     },
     "Grenada": {
       "county": "Grenada",
@@ -261,11 +261,11 @@
       "workers": 35,
       "practitioners": 2,
       "practitionerDensity": 0,
-      "activeCardholders": 450,
-      "patientDensity": 21.3391502276176,
+      "activeCardholders": 449,
+      "patientDensity": 21.291729893778452,
       "dispensaryBusinesses": 2,
       "relatedBusinesses": 63,
-      "totalProgramRecords": 1268
+      "totalProgramRecords": 1267
     },
     "Hancock": {
       "county": "Hancock",
@@ -273,22 +273,22 @@
       "workers": 99,
       "practitioners": 4,
       "practitionerDensity": 0,
-      "activeCardholders": 1897,
-      "patientDensity": 41.155031023560554,
+      "activeCardholders": 1872,
+      "patientDensity": 40.61266108387209,
       "dispensaryBusinesses": 10,
       "relatedBusinesses": 181,
-      "totalProgramRecords": 5375
+      "totalProgramRecords": 5353
     },
     "Harrison": {
       "county": "Harrison",
       "caregivers": 21,
-      "workers": 531,
+      "workers": 532,
       "practitioners": 19,
       "practitionerDensity": 0,
-      "activeCardholders": 8054,
-      "patientDensity": 38.162658023919185,
+      "activeCardholders": 8042,
+      "patientDensity": 38.10579784310381,
       "dispensaryBusinesses": 23,
-      "relatedBusinesses": 732,
+      "relatedBusinesses": 733,
       "totalProgramRecords": 22095
     },
     "Hinds": {
@@ -297,11 +297,11 @@
       "workers": 536,
       "practitioners": 19,
       "practitionerDensity": 0,
-      "activeCardholders": 4169,
-      "patientDensity": 19.147568088917467,
+      "activeCardholders": 4167,
+      "patientDensity": 19.138382400220458,
       "dispensaryBusinesses": 15,
       "relatedBusinesses": 817,
-      "totalProgramRecords": 11723
+      "totalProgramRecords": 11724
     },
     "Holmes": {
       "county": "Holmes",
@@ -325,7 +325,7 @@
       "patientDensity": 6.545752079639984,
       "dispensaryBusinesses": 0,
       "relatedBusinesses": 3,
-      "totalProgramRecords": 99
+      "totalProgramRecords": 100
     },
     "Issaquena": {
       "county": "Issaquena",
@@ -345,11 +345,11 @@
       "workers": 40,
       "practitioners": 0,
       "practitionerDensity": 0,
-      "activeCardholders": 763,
-      "patientDensity": 31.92067941262603,
+      "activeCardholders": 762,
+      "patientDensity": 31.87884365979166,
       "dispensaryBusinesses": 1,
       "relatedBusinesses": 58,
-      "totalProgramRecords": 2580
+      "totalProgramRecords": 2579
     },
     "Jackson": {
       "county": "Jackson",
@@ -357,11 +357,11 @@
       "workers": 457,
       "practitioners": 19,
       "practitionerDensity": 0,
-      "activeCardholders": 5802,
-      "patientDensity": 40.02069322296948,
+      "activeCardholders": 5806,
+      "patientDensity": 40.04828418692878,
       "dispensaryBusinesses": 17,
-      "relatedBusinesses": 711,
-      "totalProgramRecords": 15730
+      "relatedBusinesses": 712,
+      "totalProgramRecords": 15745
     },
     "Jasper": {
       "county": "Jasper",
@@ -369,11 +369,11 @@
       "workers": 16,
       "practitioners": 0,
       "practitionerDensity": 0,
-      "activeCardholders": 246,
-      "patientDensity": 15.216181109667842,
+      "activeCardholders": 245,
+      "patientDensity": 15.154326714913095,
       "dispensaryBusinesses": 0,
       "relatedBusinesses": 22,
-      "totalProgramRecords": 773
+      "totalProgramRecords": 772
     },
     "Jefferson": {
       "county": "Jefferson",
@@ -393,11 +393,11 @@
       "workers": 30,
       "practitioners": 0,
       "practitionerDensity": 0,
-      "activeCardholders": 123,
-      "patientDensity": 11.093073593073592,
+      "activeCardholders": 124,
+      "patientDensity": 11.183261183261184,
       "dispensaryBusinesses": 0,
       "relatedBusinesses": 59,
-      "totalProgramRecords": 415
+      "totalProgramRecords": 418
     },
     "Jones": {
       "county": "Jones",
@@ -405,10 +405,10 @@
       "workers": 90,
       "practitioners": 4,
       "practitionerDensity": 0,
-      "activeCardholders": 1240,
-      "patientDensity": 18.62728897835329,
+      "activeCardholders": 1236,
+      "patientDensity": 18.56720094939086,
       "dispensaryBusinesses": 3,
-      "relatedBusinesses": 136,
+      "relatedBusinesses": 137,
       "totalProgramRecords": 3741
     },
     "Kemper": {
@@ -417,11 +417,11 @@
       "workers": 27,
       "practitioners": 0,
       "practitionerDensity": 0,
-      "activeCardholders": 124,
-      "patientDensity": 14.328634157614976,
+      "activeCardholders": 123,
+      "patientDensity": 14.213080656343887,
       "dispensaryBusinesses": 0,
       "relatedBusinesses": 53,
-      "totalProgramRecords": 471
+      "totalProgramRecords": 470
     },
     "Lafayette": {
       "county": "Lafayette",
@@ -429,11 +429,11 @@
       "workers": 253,
       "practitioners": 8,
       "practitionerDensity": 0,
-      "activeCardholders": 1978,
-      "patientDensity": 34.3313373253493,
+      "activeCardholders": 1976,
+      "patientDensity": 34.29662414301831,
       "dispensaryBusinesses": 7,
       "relatedBusinesses": 324,
-      "totalProgramRecords": 7156
+      "totalProgramRecords": 7160
     },
     "Lamar": {
       "county": "Lamar",
@@ -441,11 +441,11 @@
       "workers": 96,
       "practitioners": 4,
       "practitionerDensity": 0,
-      "activeCardholders": 1318,
-      "patientDensity": 20.035571500235623,
+      "activeCardholders": 1323,
+      "patientDensity": 20.11157897937157,
       "dispensaryBusinesses": 4,
       "relatedBusinesses": 160,
-      "totalProgramRecords": 4413
+      "totalProgramRecords": 4424
     },
     "Lauderdale": {
       "county": "Lauderdale",
@@ -457,7 +457,7 @@
       "patientDensity": 18.68723908383166,
       "dispensaryBusinesses": 8,
       "relatedBusinesses": 367,
-      "totalProgramRecords": 4760
+      "totalProgramRecords": 4761
     },
     "Lawrence": {
       "county": "Lawrence",
@@ -477,11 +477,11 @@
       "workers": 59,
       "practitioners": 0,
       "practitionerDensity": 0,
-      "activeCardholders": 302,
-      "patientDensity": 14.289093920037852,
+      "activeCardholders": 301,
+      "patientDensity": 14.241779039507925,
       "dispensaryBusinesses": 1,
       "relatedBusinesses": 82,
-      "totalProgramRecords": 853
+      "totalProgramRecords": 852
     },
     "Lee": {
       "county": "Lee",
@@ -489,11 +489,11 @@
       "workers": 213,
       "practitioners": 18,
       "practitionerDensity": 0,
-      "activeCardholders": 2794,
-      "patientDensity": 33.6792873588158,
+      "activeCardholders": 2793,
+      "patientDensity": 33.66723321158645,
       "dispensaryBusinesses": 8,
       "relatedBusinesses": 376,
-      "totalProgramRecords": 9862
+      "totalProgramRecords": 9866
     },
     "Leflore": {
       "county": "Leflore",
@@ -501,8 +501,8 @@
       "workers": 26,
       "practitioners": 2,
       "practitionerDensity": 0,
-      "activeCardholders": 295,
-      "patientDensity": 11.102747459540836,
+      "activeCardholders": 294,
+      "patientDensity": 11.065111027474595,
       "dispensaryBusinesses": 1,
       "relatedBusinesses": 31,
       "totalProgramRecords": 726
@@ -513,11 +513,11 @@
       "workers": 91,
       "practitioners": 1,
       "practitionerDensity": 0,
-      "activeCardholders": 617,
-      "patientDensity": 17.772272949851658,
+      "activeCardholders": 618,
+      "patientDensity": 17.801077282023215,
       "dispensaryBusinesses": 2,
       "relatedBusinesses": 129,
-      "totalProgramRecords": 1639
+      "totalProgramRecords": 1640
     },
     "Lowndes": {
       "county": "Lowndes",
@@ -525,11 +525,11 @@
       "workers": 183,
       "practitioners": 5,
       "practitionerDensity": 0,
-      "activeCardholders": 1479,
-      "patientDensity": 25.675746054892976,
+      "activeCardholders": 1477,
+      "patientDensity": 25.641025641025642,
       "dispensaryBusinesses": 5,
       "relatedBusinesses": 283,
-      "totalProgramRecords": 5291
+      "totalProgramRecords": 5298
     },
     "Madison": {
       "county": "Madison",
@@ -537,11 +537,11 @@
       "workers": 339,
       "practitioners": 11,
       "practitionerDensity": 0,
-      "activeCardholders": 2586,
-      "patientDensity": 23.27360434872607,
+      "activeCardholders": 2585,
+      "patientDensity": 23.264604501723472,
       "dispensaryBusinesses": 5,
       "relatedBusinesses": 474,
-      "totalProgramRecords": 7731
+      "totalProgramRecords": 7733
     },
     "Marion": {
       "county": "Marion",
@@ -549,11 +549,11 @@
       "workers": 25,
       "practitioners": 1,
       "practitionerDensity": 0,
-      "activeCardholders": 467,
-      "patientDensity": 19.41787941787942,
+      "activeCardholders": 472,
+      "patientDensity": 19.625779625779625,
       "dispensaryBusinesses": 0,
       "relatedBusinesses": 31,
-      "totalProgramRecords": 1428
+      "totalProgramRecords": 1435
     },
     "Marshall": {
       "county": "Marshall",
@@ -561,11 +561,11 @@
       "workers": 40,
       "practitioners": 2,
       "practitionerDensity": 0,
-      "activeCardholders": 738,
-      "patientDensity": 21.63588390501319,
+      "activeCardholders": 704,
+      "patientDensity": 20.639108765757843,
       "dispensaryBusinesses": 3,
       "relatedBusinesses": 65,
-      "totalProgramRecords": 2047
+      "totalProgramRecords": 2014
     },
     "Monroe": {
       "county": "Monroe",
@@ -573,11 +573,11 @@
       "workers": 30,
       "practitioners": 4,
       "practitionerDensity": 0,
-      "activeCardholders": 838,
-      "patientDensity": 24.957560234684458,
+      "activeCardholders": 839,
+      "patientDensity": 24.98734252613396,
       "dispensaryBusinesses": 1,
       "relatedBusinesses": 59,
-      "totalProgramRecords": 2701
+      "totalProgramRecords": 2705
     },
     "Montgomery": {
       "county": "Montgomery",
@@ -585,11 +585,11 @@
       "workers": 7,
       "practitioners": 0,
       "practitionerDensity": 0,
-      "activeCardholders": 159,
-      "patientDensity": 16.684155299055615,
+      "activeCardholders": 157,
+      "patientDensity": 16.474291710388247,
       "dispensaryBusinesses": 0,
       "relatedBusinesses": 7,
-      "totalProgramRecords": 417
+      "totalProgramRecords": 415
     },
     "Neshoba": {
       "county": "Neshoba",
@@ -597,11 +597,11 @@
       "workers": 48,
       "practitioners": 3,
       "practitionerDensity": 0,
-      "activeCardholders": 627,
-      "patientDensity": 21.86726188400237,
+      "activeCardholders": 618,
+      "patientDensity": 21.553377742126738,
       "dispensaryBusinesses": 1,
       "relatedBusinesses": 53,
-      "totalProgramRecords": 1925
+      "totalProgramRecords": 1917
     },
     "Newton": {
       "county": "Newton",
@@ -609,11 +609,11 @@
       "workers": 41,
       "practitioners": 0,
       "practitionerDensity": 0,
-      "activeCardholders": 340,
-      "patientDensity": 16.168148746968473,
+      "activeCardholders": 339,
+      "patientDensity": 16.12059536830092,
       "dispensaryBusinesses": 0,
       "relatedBusinesses": 41,
-      "totalProgramRecords": 1047
+      "totalProgramRecords": 1046
     },
     "Noxubee": {
       "county": "Noxubee",
@@ -621,11 +621,11 @@
       "workers": 2,
       "practitioners": 0,
       "practitionerDensity": 0,
-      "activeCardholders": 97,
-      "patientDensity": 9.70970970970971,
+      "activeCardholders": 96,
+      "patientDensity": 9.60960960960961,
       "dispensaryBusinesses": 0,
       "relatedBusinesses": 2,
-      "totalProgramRecords": 253
+      "totalProgramRecords": 252
     },
     "Oktibbeha": {
       "county": "Oktibbeha",
@@ -633,11 +633,11 @@
       "workers": 66,
       "practitioners": 3,
       "practitionerDensity": 0,
-      "activeCardholders": 990,
-      "patientDensity": 19.2505882124176,
+      "activeCardholders": 992,
+      "patientDensity": 19.289478289614404,
       "dispensaryBusinesses": 3,
       "relatedBusinesses": 96,
-      "totalProgramRecords": 3484
+      "totalProgramRecords": 3486
     },
     "Panola": {
       "county": "Panola",
@@ -645,11 +645,11 @@
       "workers": 87,
       "practitioners": 2,
       "practitionerDensity": 0,
-      "activeCardholders": 874,
-      "patientDensity": 26.75974403723095,
+      "activeCardholders": 875,
+      "patientDensity": 26.790361593337618,
       "dispensaryBusinesses": 2,
       "relatedBusinesses": 169,
-      "totalProgramRecords": 2922
+      "totalProgramRecords": 2923
     },
     "Pearl River": {
       "county": "Pearl River",
@@ -657,11 +657,11 @@
       "workers": 60,
       "practitioners": 3,
       "practitionerDensity": 0,
-      "activeCardholders": 1679,
-      "patientDensity": 29.321877019262676,
+      "activeCardholders": 1673,
+      "patientDensity": 29.217093658860307,
       "dispensaryBusinesses": 2,
       "relatedBusinesses": 66,
-      "totalProgramRecords": 4674
+      "totalProgramRecords": 4669
     },
     "Perry": {
       "county": "Perry",
@@ -673,7 +673,7 @@
       "patientDensity": 22.343420126671358,
       "dispensaryBusinesses": 0,
       "relatedBusinesses": 19,
-      "totalProgramRecords": 777
+      "totalProgramRecords": 778
     },
     "Pike": {
       "county": "Pike",
@@ -681,11 +681,11 @@
       "workers": 102,
       "practitioners": 3,
       "practitionerDensity": 0,
-      "activeCardholders": 564,
-      "patientDensity": 14.226616890323882,
+      "activeCardholders": 563,
+      "patientDensity": 14.201392392291394,
       "dispensaryBusinesses": 2,
       "relatedBusinesses": 159,
-      "totalProgramRecords": 1664
+      "totalProgramRecords": 1663
     },
     "Pontotoc": {
       "county": "Pontotoc",
@@ -693,11 +693,11 @@
       "workers": 43,
       "practitioners": 2,
       "practitionerDensity": 0,
-      "activeCardholders": 718,
-      "patientDensity": 22.874255312370575,
+      "activeCardholders": 719,
+      "patientDensity": 22.906113606677497,
       "dispensaryBusinesses": 0,
       "relatedBusinesses": 43,
-      "totalProgramRecords": 2321
+      "totalProgramRecords": 2322
     },
     "Prentiss": {
       "county": "Prentiss",
@@ -705,11 +705,11 @@
       "workers": 36,
       "practitioners": 5,
       "practitionerDensity": 0,
-      "activeCardholders": 808,
-      "patientDensity": 32.59115843820587,
+      "activeCardholders": 809,
+      "patientDensity": 32.63149403033236,
       "dispensaryBusinesses": 2,
       "relatedBusinesses": 55,
-      "totalProgramRecords": 2623
+      "totalProgramRecords": 2627
     },
     "Quitman": {
       "county": "Quitman",
@@ -729,11 +729,11 @@
       "workers": 608,
       "practitioners": 23,
       "practitionerDensity": 0.1446731958308959,
-      "activeCardholders": 5532,
-      "patientDensity": 34.79704866680505,
+      "activeCardholders": 5527,
+      "patientDensity": 34.765597972059204,
       "dispensaryBusinesses": 11,
       "relatedBusinesses": 740,
-      "totalProgramRecords": 16553
+      "totalProgramRecords": 16556
     },
     "Scott": {
       "county": "Scott",
@@ -741,11 +741,11 @@
       "workers": 58,
       "practitioners": 0,
       "practitionerDensity": 0,
-      "activeCardholders": 469,
-      "patientDensity": 16.927130328075936,
+      "activeCardholders": 468,
+      "patientDensity": 16.891038365755946,
       "dispensaryBusinesses": 2,
       "relatedBusinesses": 84,
-      "totalProgramRecords": 1376
+      "totalProgramRecords": 1375
     },
     "Sharkey": {
       "county": "Sharkey",
@@ -765,11 +765,11 @@
       "workers": 51,
       "practitioners": 3,
       "practitionerDensity": 0,
-      "activeCardholders": 593,
-      "patientDensity": 23.175831476921875,
+      "activeCardholders": 595,
+      "patientDensity": 23.253996169930044,
       "dispensaryBusinesses": 2,
       "relatedBusinesses": 77,
-      "totalProgramRecords": 1761
+      "totalProgramRecords": 1764
     },
     "Smith": {
       "county": "Smith",
@@ -801,11 +801,11 @@
       "workers": 18,
       "practitioners": 1,
       "practitionerDensity": 0,
-      "activeCardholders": 157,
-      "patientDensity": 6.327838458748136,
+      "activeCardholders": 158,
+      "patientDensity": 6.3681431623070415,
       "dispensaryBusinesses": 0,
       "relatedBusinesses": 35,
-      "totalProgramRecords": 443
+      "totalProgramRecords": 444
     },
     "Tallahatchie": {
       "county": "Tallahatchie",
@@ -825,8 +825,8 @@
       "workers": 47,
       "practitioners": 2,
       "practitionerDensity": 0,
-      "activeCardholders": 792,
-      "patientDensity": 27.989821882951652,
+      "activeCardholders": 791,
+      "patientDensity": 27.954481198756007,
       "dispensaryBusinesses": 2,
       "relatedBusinesses": 62,
       "totalProgramRecords": 2170
@@ -841,7 +841,7 @@
       "patientDensity": 25.33712845877467,
       "dispensaryBusinesses": 1,
       "relatedBusinesses": 19,
-      "totalProgramRecords": 1682
+      "totalProgramRecords": 1684
     },
     "Tishomingo": {
       "county": "Tishomingo",
@@ -849,11 +849,11 @@
       "workers": 39,
       "practitioners": 9,
       "practitionerDensity": 0,
-      "activeCardholders": 768,
-      "patientDensity": 41.248187335517486,
+      "activeCardholders": 770,
+      "patientDensity": 41.35560449003706,
       "dispensaryBusinesses": 1,
       "relatedBusinesses": 53,
-      "totalProgramRecords": 2347
+      "totalProgramRecords": 2350
     },
     "Tunica": {
       "county": "Tunica",
@@ -873,11 +873,11 @@
       "workers": 35,
       "practitioners": 0,
       "practitionerDensity": 0,
-      "activeCardholders": 670,
-      "patientDensity": 23.822222222222223,
+      "activeCardholders": 671,
+      "patientDensity": 23.857777777777777,
       "dispensaryBusinesses": 0,
       "relatedBusinesses": 35,
-      "totalProgramRecords": 2374
+      "totalProgramRecords": 2377
     },
     "Walthall": {
       "county": "Walthall",
@@ -901,7 +901,7 @@
       "patientDensity": 21.032146123004058,
       "dispensaryBusinesses": 2,
       "relatedBusinesses": 291,
-      "totalProgramRecords": 2602
+      "totalProgramRecords": 2603
     },
     "Washington": {
       "county": "Washington",
@@ -937,7 +937,7 @@
       "patientDensity": 20.114079855899128,
       "dispensaryBusinesses": 0,
       "relatedBusinesses": 9,
-      "totalProgramRecords": 657
+      "totalProgramRecords": 658
     },
     "Wilkinson": {
       "county": "Wilkinson",
@@ -957,11 +957,11 @@
       "workers": 8,
       "practitioners": 0,
       "practitionerDensity": 0,
-      "activeCardholders": 243,
-      "patientDensity": 13.85167873225788,
+      "activeCardholders": 242,
+      "patientDensity": 13.794675939121017,
       "dispensaryBusinesses": 0,
       "relatedBusinesses": 8,
-      "totalProgramRecords": 763
+      "totalProgramRecords": 762
     },
     "Yalobusha": {
       "county": "Yalobusha",
@@ -969,11 +969,11 @@
       "workers": 65,
       "practitioners": 1,
       "practitionerDensity": 0,
-      "activeCardholders": 490,
-      "patientDensity": 39.63118731802006,
+      "activeCardholders": 491,
+      "patientDensity": 39.712067292138464,
       "dispensaryBusinesses": 1,
       "relatedBusinesses": 97,
-      "totalProgramRecords": 1688
+      "totalProgramRecords": 1692
     },
     "Yazoo": {
       "county": "Yazoo",
@@ -981,11 +981,11 @@
       "workers": 60,
       "practitioners": 0,
       "practitionerDensity": 0,
-      "activeCardholders": 312,
-      "patientDensity": 12.024048096192384,
+      "activeCardholders": 311,
+      "patientDensity": 11.985509480499461,
       "dispensaryBusinesses": 2,
       "relatedBusinesses": 119,
-      "totalProgramRecords": 1044
+      "totalProgramRecords": 1043
     }
   }
 }
