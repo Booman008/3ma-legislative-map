@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:29:58.942Z",
+  "generatedAt": "2026-12-25T17:27:27.364Z",
   "sources": {
     "countyMetrics": {
       "url": "https://data.mmcp.ms.gov/resource/7msu-vp6z.json",
@@ -8,8 +8,10 @@
       "rowCount": 82,
       "fetchedAt": "2026-12-24T17:28:40.764Z",
       "input": "CSV Imports/mmcp_county_metrics_latest.csv",
-      "generatedAt": "2026-12-24T17:29:58.942Z",
-      "status": "fetched"
+      "generatedAt": "2026-12-25T17:27:27.364Z",
+      "status": "fallback",
+      "error": "This operation was aborted",
+      "fallbackInput": "CSV Imports/mmcp_county_metrics_latest.csv"
     },
     "licenses": {
       "url": "https://www.mmcp.ms.gov/search_business",
@@ -17,29 +19,29 @@
       "reportedTotal": 358,
       "fetchedAt": "2026-12-08T22:07:53.239Z",
       "input": "CSV Imports/mmcp_business_licenses_latest.csv",
-      "generatedAt": "2026-12-24T17:29:58.942Z",
+      "generatedAt": "2026-12-25T17:27:27.364Z",
       "status": "fallback",
       "error": "Failed to fetch https://www.mmcp.ms.gov/search_business: 403 Forbidden",
       "fallbackInput": "CSV Imports/mmcp_business_licenses_latest.csv"
     },
     "legislators": {
       "input": "CSV Imports/3MA Mississippi Legislature Tracksheet - Scorecard_Public (1).csv",
-      "generatedAt": "2026-12-24T17:29:58.942Z"
+      "generatedAt": "2026-12-25T17:27:27.364Z"
     }
   },
   "generatedFiles": {
     "legislators": {
       "path": "data/legislators.json",
-      "generatedAt": "2026-12-24T17:29:58.942Z"
+      "generatedAt": "2026-12-25T17:27:27.364Z"
     },
     "licenses": {
       "path": "data/licenses.json",
-      "generatedAt": "2026-12-24T17:29:58.942Z",
+      "generatedAt": "2026-12-25T17:27:27.364Z",
       "rowCount": 358
     },
     "countyMetrics": {
       "path": "data/county_metrics.json",
-      "generatedAt": "2026-12-24T17:29:58.942Z",
+      "generatedAt": "2026-12-25T17:27:27.364Z",
       "rowCount": 82
     }
   }
