@@ -1,6 +1,6 @@
 {
   "source": "CSV Imports/mmcp_county_metrics_latest.csv",
-  "generatedAt": "2026-12-26T16:42:31.438Z",
+  "generatedAt": "2026-12-27T17:10:01.182Z",
   "counties": 82,
   "countyMetrics": {
     "Adams": {
@@ -201,11 +201,11 @@
       "workers": 196,
       "practitioners": 18,
       "practitionerDensity": 0,
-      "activeCardholders": 4556,
-      "patientDensity": 23.76345039457968,
+      "activeCardholders": 4555,
+      "patientDensity": 23.758234536284117,
       "dispensaryBusinesses": 13,
       "relatedBusinesses": 291,
-      "totalProgramRecords": 14149
+      "totalProgramRecords": 14148
     },
     "Forrest": {
       "county": "Forrest",
@@ -285,11 +285,11 @@
       "workers": 534,
       "practitioners": 19,
       "practitionerDensity": 0,
-      "activeCardholders": 8076,
-      "patientDensity": 38.26690168874737,
+      "activeCardholders": 8075,
+      "patientDensity": 38.26216334034609,
       "dispensaryBusinesses": 23,
       "relatedBusinesses": 738,
-      "totalProgramRecords": 22360
+      "totalProgramRecords": 22359
     },
     "Hinds": {
       "county": "Hinds",
@@ -297,11 +297,11 @@
       "workers": 536,
       "practitioners": 19,
       "practitionerDensity": 0,
-      "activeCardholders": 4192,
-      "patientDensity": 19.253203508933083,
+      "activeCardholders": 4191,
+      "patientDensity": 19.24861066458458,
       "dispensaryBusinesses": 15,
       "relatedBusinesses": 821,
-      "totalProgramRecords": 11824
+      "totalProgramRecords": 11823
     },
     "Holmes": {
       "county": "Holmes",
@@ -357,11 +357,11 @@
       "workers": 457,
       "practitioners": 19,
       "practitionerDensity": 0,
-      "activeCardholders": 5841,
-      "patientDensity": 40.28970512157269,
+      "activeCardholders": 5840,
+      "patientDensity": 40.28280738058286,
       "dispensaryBusinesses": 17,
       "relatedBusinesses": 715,
-      "totalProgramRecords": 15953
+      "totalProgramRecords": 15952
     },
     "Jasper": {
       "county": "Jasper",
@@ -453,11 +453,11 @@
       "workers": 211,
       "practitioners": 8,
       "practitionerDensity": 0,
-      "activeCardholders": 1334,
-      "patientDensity": 18.814171273835044,
+      "activeCardholders": 1333,
+      "patientDensity": 18.800067697168,
       "dispensaryBusinesses": 8,
       "relatedBusinesses": 368,
-      "totalProgramRecords": 4804
+      "totalProgramRecords": 4803
     },
     "Lawrence": {
       "county": "Lawrence",
@@ -489,11 +489,11 @@
       "workers": 214,
       "practitioners": 18,
       "practitionerDensity": 0,
-      "activeCardholders": 2822,
-      "patientDensity": 34.01680348123772,
+      "activeCardholders": 2821,
+      "patientDensity": 34.004749334008366,
       "dispensaryBusinesses": 8,
       "relatedBusinesses": 378,
-      "totalProgramRecords": 9976
+      "totalProgramRecords": 9975
     },
     "Leflore": {
       "county": "Leflore",
@@ -645,11 +645,11 @@
       "workers": 87,
       "practitioners": 2,
       "practitionerDensity": 0,
-      "activeCardholders": 871,
-      "patientDensity": 26.667891368910933,
+      "activeCardholders": 870,
+      "patientDensity": 26.637273812804263,
       "dispensaryBusinesses": 2,
       "relatedBusinesses": 169,
-      "totalProgramRecords": 2939
+      "totalProgramRecords": 2938
     },
     "Pearl River": {
       "county": "Pearl River",
@@ -693,11 +693,11 @@
       "workers": 43,
       "practitioners": 2,
       "practitionerDensity": 0,
-      "activeCardholders": 718,
-      "patientDensity": 22.874255312370575,
+      "activeCardholders": 717,
+      "patientDensity": 22.842397018063654,
       "dispensaryBusinesses": 0,
       "relatedBusinesses": 43,
-      "totalProgramRecords": 2339
+      "totalProgramRecords": 2338
     },
     "Prentiss": {
       "county": "Prentiss",
